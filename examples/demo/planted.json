@@ -1,0 +1,36 @@
+{
+  "seed": 7,
+  "note": "Questions planted to fail in every lexical config, by cause. rag-eval does not read this file; the tests compare it with the report.",
+  "vocabulary": [
+    "q030",
+    "q033",
+    "q045",
+    "q060",
+    "q064",
+    "q065",
+    "q068",
+    "q118",
+    "q126",
+    "q139"
+  ],
+  "split": [
+    "q010",
+    "q022",
+    "q041",
+    "q046",
+    "q070",
+    "q078",
+    "q086",
+    "q091",
+    "q096",
+    "q150"
+  ],
+  "distractor": [
+    "q016",
+    "q032",
+    "q052",
+    "q062",
+    "q136",
+    "q145"
+  ]
+}

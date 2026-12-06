@@ -1,0 +1,150 @@
+{"id": "q001", "question": "Display shows E09, what do I do?", "expected_docs": ["support/error-codes"], "answer": "the reservoir is not seated", "tags": ["support", "rephrased"]}
+{"id": "q002", "question": "How many weeks between tablet backflushes?", "expected_docs": ["manual/backflush"], "answer": "every 4 weeks", "tags": ["manual", "rephrased"]}
+{"id": "q003", "question": "What should I do before I tamp?", "expected_docs": ["manual/tamping"], "answer": "Use a distribution tool or tap the basket twice", "tags": ["manual"]}
+{"id": "q004", "question": "Which cleaning tablets should I use?", "answer": "2.5 g phosphate-free tablets", "tags": ["span-only"]}
+{"id": "q005", "question": "The screen says E31, is that serious?", "expected_docs": ["support/error-codes"], "answer": "the brew boiler probe is open circuit", "tags": ["support", "rephrased"]}
+{"id": "q006", "question": "How do I restore the factory volumes?", "expected_docs": ["manual/programming"], "answer": "Holding both cup buttons for ten seconds", "tags": ["manual"]}
+{"id": "q007", "question": "What part number is the four-hole steam tip?", "expected_docs": ["manual/steam-wand"], "answer": "part VS-418", "tags": ["manual"]}
+{"id": "q008", "question": "No flow from the group, what now?", "expected_docs": ["support/slow-flow"], "answer": "soak the shower screen in cleaner for 30 minutes", "tags": ["support", "rephrased"]}
+{"id": "q009", "question": "What are the standby power draw and the eco mode wake time?", "expected_docs": ["faq/energy", "manual/eco-mode"], "tags": ["multi-doc"]}
+{"id": "q010", "question": "What is the full routine for texturing milk?", "expected_docs": ["manual/milk"], "answer": "Fill the jug to just below the spout and keep the milk cold. Open the valve fully with the tip just under the surface. Stop stretching when the jug feels warm and let the milk spin. Close the valve before lifting the jug, then tap and swirl it.", "tags": ["manual"]}
+{"id": "q011", "question": "Nothing happens at the rocker switch, help?", "expected_docs": ["support/no-power"], "answer": "Check the rocker switch at the back", "tags": ["support", "rephrased"]}
+{"id": "q012", "question": "Signs that the gasket is worn out?", "expected_docs": ["manual/gaskets"], "answer": "lets the handle swing past six o'clock", "tags": ["manual", "rephrased"]}
+{"id": "q013", "question": "My V2 will not turn on, what should I check first?", "expected_docs": ["support/no-power"], "answer": "Check the rocker switch at the back", "tags": ["support"]}
+{"id": "q014", "question": "Why does the pump rattle?", "expected_docs": ["support/noisy-pump"], "answer": "a loose pump mount", "tags": ["support", "rephrased"]}
+{"id": "q015", "question": "How often should I descale without a filter?", "expected_docs": ["manual/descaling"], "answer": "every 80 litres when no filter is fitted", "tags": ["manual"]}
+{"id": "q016", "question": "How much liquid does the drip tray hold before the float pops up?", "expected_docs": ["manual/cleaning-daily"], "answer": "it holds 600 ml of liquid", "tags": ["manual"]}
+{"id": "q017", "question": "What should I run before storing it in the cold?", "expected_docs": ["faq/travel"], "answer": "Run the Drain program under Maintenance", "tags": ["faq"]}
+{"id": "q018", "question": "What does E09 on the display mean?", "expected_docs": ["support/error-codes"], "answer": "the reservoir is not seated", "tags": ["support"]}
+{"id": "q019", "question": "How should the reservoir be lifted out for refilling?", "expected_docs": ["manual/water-tank"], "answer": "Lift the reservoir straight up", "tags": ["manual"]}
+{"id": "q020", "question": "How long is the V2 warranty?", "expected_docs": ["faq/warranty"], "answer": "3 years from delivery", "tags": ["faq"]}
+{"id": "q021", "question": "When will my order arrive?", "expected_docs": ["faq/shipping"], "answer": "three to five working days", "tags": ["faq", "rephrased"]}
+{"id": "q022", "question": "What is the first setup procedure before the first shot?", "expected_docs": ["manual/first-setup"], "answer": "Fill the reservoir with fresh water and slide it into place. Switch on at the back and answer the prompts on the welcome screen. Let the machine prime both boilers, which takes about eight minutes. Run one full reservoir through the group and the outlet before brewing.", "tags": ["manual"]}
+{"id": "q023", "question": "What does a warranty claim need from me?", "expected_docs": ["support/warranty-claim"], "answer": "the serial number from under the reservoir and a short video", "tags": ["support", "rephrased"]}
+{"id": "q024", "question": "Which parts are sold separately, like the four-hole tip or the direct connect kit?", "expected_docs": ["manual/steam-wand", "faq/plumbing"], "tags": ["multi-doc"]}
+{"id": "q025", "question": "What do I send with a warranty claim?", "expected_docs": ["support/warranty-claim"], "answer": "the serial number from under the reservoir and a short video", "tags": ["support"]}
+{"id": "q026", "question": "Why is water leaking under the machine?", "expected_docs": ["support/leaks"], "answer": "an overfull catch basin or a reservoir valve", "tags": ["support", "rephrased"]}
+{"id": "q027", "question": "How long do the boilers take to be ready?", "expected_docs": ["manual/eco-mode"], "answer": "within six minutes", "tags": ["manual", "rephrased"]}
+{"id": "q028", "question": "How often do I backflush and how often do I descale?", "expected_docs": ["manual/backflush", "manual/descaling"], "tags": ["multi-doc"]}
+{"id": "q029", "question": "How many days do I have to return an unused V2?", "expected_docs": ["faq/returns"], "answer": "within 30 days", "tags": ["faq"]}
+{"id": "q030", "question": "How much H2O fits in the jug at the back?", "expected_docs": ["manual/water-tank"], "answer": "The reservoir holds 2.0 litres", "tags": ["manual"]}
+{"id": "q031", "question": "How often should the Rivelle cartridge be replaced?", "expected_docs": ["manual/water-filter"], "answer": "every 12 months or after 40 litres", "tags": ["manual"]}
+{"id": "q032", "question": "Which grind setting on the burr grinder suits a ristretto shot?", "expected_docs": ["manual/dial-in"], "answer": "position 7 suits most medium roasts", "tags": ["manual"]}
+{"id": "q033", "question": "When does it go to sleep by itself?", "expected_docs": ["manual/eco-mode"], "answer": "Standby starts after 30 minutes without a shot", "tags": ["manual"]}
+{"id": "q034", "question": "What does a sour and thin taste mean?", "expected_docs": ["manual/dial-in"], "answer": "Sour and thin means under-extracted", "tags": ["manual"]}
+{"id": "q035", "question": "How do I switch the language of the display?", "expected_docs": ["manual/first-setup"], "answer": "under Settings, then Region", "tags": ["manual", "rephrased"]}
+{"id": "q036", "question": "What should I try for bitter shots?", "expected_docs": ["support/bitter-shots"], "answer": "grind coarser or drop the temperature", "tags": ["support"]}
+{"id": "q037", "question": "Do oily dark roasts cause problems?", "expected_docs": ["faq/beans"], "answer": "need more frequent backflushing", "tags": ["faq"]}
+{"id": "q038", "question": "Does the warranty cover scale damage?", "expected_docs": ["faq/warranty"], "answer": "Scale damage is excluded", "tags": ["faq", "rephrased"]}
+{"id": "q039", "question": "What is part VS-310?", "answer": "A bottomless portafilter", "tags": ["span-only"]}
+{"id": "q040", "question": "Which kit connects the V2 to a water line?", "expected_docs": ["faq/plumbing"], "answer": "part VS-220", "tags": ["faq"]}
+{"id": "q041", "question": "How do I pair the app with the machine?", "expected_docs": ["support/app-pairing"], "answer": "Enable Bluetooth on your phone and open the Verdella app. On the machine hold the menu button until the pairing icon blinks. Pick the machine from the list in the app within one minute. Type the six-digit code shown on the display to finish pairing.", "tags": ["support"]}
+{"id": "q042", "question": "How do I clean the group at the end of the day?", "expected_docs": ["manual/cleaning-daily"], "answer": "Wipe the group with a damp cloth and run a short flush", "tags": ["manual"]}
+{"id": "q043", "question": "How many minutes for an update?", "expected_docs": ["support/firmware-update"], "answer": "about 30 minutes", "tags": ["support", "rephrased"]}
+{"id": "q044", "question": "Is longer preinfusion good for light roasts?", "expected_docs": ["manual/preinfusion"], "answer": "Longer preinfusion helps light roasts", "tags": ["manual", "rephrased"]}
+{"id": "q045", "question": "How can I save my own pour amount?", "expected_docs": ["manual/programming"], "answer": "Hold the two-cup button for three seconds", "tags": ["manual"]}
+{"id": "q046", "question": "How do I run the descaling program?", "expected_docs": ["manual/descaling"], "answer": "Empty the reservoir and fill it with one litre of water and one sachet of descaler. Place a large bowl under the group and another under the steam wand. Start the Descale program under Maintenance and leave the machine for forty minutes. Rinse the reservoir and run two full tanks of clean water through both outlets.", "tags": ["manual"]}
+{"id": "q047", "question": "Sour or bitter shots: what are the fixes?", "expected_docs": ["support/sour-shots", "support/bitter-shots"], "tags": ["multi-doc"]}
+{"id": "q048", "question": "What temperature is water from the outlet?", "expected_docs": ["manual/hot-water"], "answer": "about 85 degrees", "tags": ["manual"]}
+{"id": "q049", "question": "What does the blue drop on the display mean?", "expected_docs": ["manual/water-tank"], "answer": "the reservoir drops below 300 ml", "tags": ["manual"]}
+{"id": "q050", "question": "What do I check for weak steam and for slow flow?", "expected_docs": ["support/steam-weak", "support/slow-flow"], "tags": ["multi-doc"]}
+{"id": "q051", "question": "Is the V2 fine for a small office?", "expected_docs": ["faq/capacity"], "answer": "rated for 30 drinks a day", "tags": ["faq", "rephrased"]}
+{"id": "q052", "question": "How warm does the cup warmer tray get on top?", "expected_docs": ["manual/specifications"], "answer": "about 45 degrees", "tags": ["manual"]}
+{"id": "q053", "question": "Will a voltage converter work?", "expected_docs": ["faq/voltage"], "answer": "Step-up converters are not supported", "tags": ["faq", "rephrased"]}
+{"id": "q054", "question": "How many grams of coffee in and espresso out to start?", "expected_docs": ["manual/pulling-shots"], "answer": "19 g of coffee in and 38 g of espresso out", "tags": ["manual", "rephrased"]}
+{"id": "q055", "question": "Which screwdriver removes the shower screen?", "expected_docs": ["manual/shower-screen"], "answer": "a single Torx T20 screw", "tags": ["manual"]}
+{"id": "q056", "question": "How much clearance does the V2 need above it?", "expected_docs": ["manual/first-setup"], "answer": "40 mm of clearance", "tags": ["manual"]}
+{"id": "q057", "question": "Daily group cleaning steps?", "expected_docs": ["manual/cleaning-daily"], "answer": "Wipe the group with a damp cloth and run a short flush", "tags": ["manual", "rephrased"]}
+{"id": "q058", "question": "How big is the jug that comes with it?", "expected_docs": ["manual/unboxing"], "answer": "a 450 ml milk jug", "tags": ["manual", "rephrased"]}
+{"id": "q059", "question": "What does a rattle that stops when I press the side panel mean?", "expected_docs": ["support/noisy-pump"], "answer": "a loose pump mount", "tags": ["support"]}
+{"id": "q060", "question": "How hard do I push down on the grounds?", "expected_docs": ["manual/tamping"], "answer": "about 15 kg of force", "tags": ["manual"]}
+{"id": "q061", "question": "How long do warranty repairs take?", "expected_docs": ["support/warranty-claim"], "answer": "14 days on average, door to door", "tags": ["support"]}
+{"id": "q062", "question": "What water hardness level should the filter cartridge be set to?", "expected_docs": ["manual/first-setup"], "answer": "set the level to 4 on the menu", "tags": ["manual"]}
+{"id": "q063", "question": "How often should I backflush with a cleaning tablet?", "expected_docs": ["manual/backflush"], "answer": "every 4 weeks", "tags": ["manual"]}
+{"id": "q064", "question": "Will mine work if I move abroad?", "expected_docs": ["faq/voltage"], "answer": "the two are not interchangeable", "tags": ["faq"]}
+{"id": "q065", "question": "Do I need to blast the frother pipe briefly beforehand?", "expected_docs": ["manual/steam-wand"], "answer": "Purge the wand for two seconds before and after texturing", "tags": ["manual"]}
+{"id": "q066", "question": "What is the return window for unused machines?", "expected_docs": ["faq/returns"], "answer": "within 30 days", "tags": ["faq", "rephrased"]}
+{"id": "q067", "question": "What range can preinfusion length be set to?", "expected_docs": ["manual/preinfusion"], "answer": "from 0 to 10 seconds", "tags": ["manual"]}
+{"id": "q068", "question": "How heavy is this thing to lift?", "expected_docs": ["manual/specifications"], "answer": "The V2 weighs 11 kg empty", "tags": ["manual"]}
+{"id": "q069", "question": "How do I return a machine and how long does shipping take?", "expected_docs": ["faq/returns", "faq/shipping"], "tags": ["multi-doc"]}
+{"id": "q070", "question": "How do I clean the shower screen properly?", "expected_docs": ["manual/shower-screen"], "answer": "Undo the screw and let the screen and the dispersion plate drop into your hand. Soak both parts in hot water with half a cleaning tablet for twenty minutes. Scrub the mesh with a soft nylon brush and rinse it under the tap. Refit the plate first, then the screen, and tighten the screw by hand.", "tags": ["manual"]}
+{"id": "q071", "question": "Is my pump weak? How do I test it?", "expected_docs": ["support/low-pressure"], "answer": "Use the blind basket to test", "tags": ["support", "rephrased"]}
+{"id": "q072", "question": "Why buy decaf in smaller bags?", "expected_docs": ["faq/decaf"], "answer": "Decaffeinated beans stale faster", "tags": ["faq"]}
+{"id": "q073", "question": "Which version of the app works for pairing?", "expected_docs": ["support/app-pairing"], "answer": "the app version 3.2 or later", "tags": ["support", "rephrased"]}
+{"id": "q074", "question": "How old can beans be before they taste flat?", "expected_docs": ["support/bitter-shots"], "answer": "more than 45 days past roast", "tags": ["support"]}
+{"id": "q075", "question": "How quickly are the boilers ready after standby?", "expected_docs": ["manual/eco-mode"], "answer": "within six minutes", "tags": ["manual"]}
+{"id": "q076", "question": "When is a new Rivelle cartridge due?", "expected_docs": ["manual/water-filter"], "answer": "every 12 months or after 40 litres", "tags": ["manual", "rephrased"]}
+{"id": "q077", "question": "What screw holds the shower screen?", "expected_docs": ["manual/shower-screen"], "answer": "a single Torx T20 screw", "tags": ["manual", "rephrased"]}
+{"id": "q078", "question": "How do I install the Rivelle cartridge?", "expected_docs": ["manual/water-filter"], "answer": "Soak the cartridge as described above and set the date ring to the current month. Lower it into the reservoir and press it onto the intake until it clicks. Open Settings, then Filter, and confirm that a new cartridge is fitted. Run half a reservoir through the hot water outlet to flush loose carbon.", "tags": ["manual"]}
+{"id": "q079", "question": "Tell me about warranty length and how to make a warranty claim.", "expected_docs": ["faq/warranty", "support/warranty-claim"], "tags": ["multi-doc"]}
+{"id": "q080", "question": "What causes most leaks under the V2?", "expected_docs": ["support/leaks"], "answer": "an overfull catch basin or a reservoir valve", "tags": ["support"]}
+{"id": "q081", "question": "What size is the milk jug included in the box?", "expected_docs": ["manual/unboxing"], "answer": "a 450 ml milk jug", "tags": ["manual"]}
+{"id": "q082", "question": "What does error E31 mean?", "expected_docs": ["support/error-codes"], "answer": "the brew boiler probe is open circuit", "tags": ["support"]}
+{"id": "q083", "question": "When does the shot timer freeze?", "expected_docs": ["manual/pulling-shots"], "answer": "freezes two seconds after it stops", "tags": ["manual"]}
+{"id": "q084", "question": "How can I tell the group gasket is worn?", "expected_docs": ["manual/gaskets"], "answer": "lets the handle swing past six o'clock", "tags": ["manual"]}
+{"id": "q085", "question": "Why should I keep the foam inserts from the packaging?", "expected_docs": ["manual/unboxing"], "answer": "shipping the V2 for a warranty repair without them voids transport cover", "tags": ["manual"]}
+{"id": "q086", "question": "How do I program a custom shot volume?", "expected_docs": ["manual/programming"], "answer": "Lock in a dosed portafilter and put a cup on the scale. Hold the one-cup button until the display shows Program. Press the button again when the cup holds the volume you want. The display flashes twice to confirm and the volume is saved for that button.", "tags": ["manual"]}
+{"id": "q087", "question": "How tall can a scale be to fit on the grille?", "expected_docs": ["faq/accessories"], "answer": "under 4 cm tall", "tags": ["faq"]}
+{"id": "q088", "question": "What is the starting recipe for a double espresso?", "expected_docs": ["manual/pulling-shots"], "answer": "19 g of coffee in and 38 g of espresso out", "tags": ["manual"]}
+{"id": "q089", "question": "Can the service boiler be switched off?", "expected_docs": ["manual/temperature"], "answer": "can be switched off when only brewing", "tags": ["manual"]}
+{"id": "q090", "question": "Do old beans taste flat?", "expected_docs": ["support/bitter-shots"], "answer": "more than 45 days past roast", "tags": ["support", "rephrased"]}
+{"id": "q091", "question": "What are the steps for a firmware update from the app?", "expected_docs": ["support/firmware-update"], "answer": "Open the app, pair the machine and go to Device, then Updates. Keep the phone within two metres and leave the app in the foreground. Tap Install and do not switch off the machine while the bar is filling. The machine restarts on its own and shows the new version on the display.", "tags": ["support"]}
+{"id": "q092", "question": "Where is the pin for clearing the tip holes?", "expected_docs": ["support/steam-weak"], "answer": "stored under the drip grille", "tags": ["support"]}
+{"id": "q093", "question": "What temperature does the brew boiler ship set to?", "expected_docs": ["manual/temperature"], "answer": "93 degrees", "tags": ["manual"]}
+{"id": "q094", "question": "What is the rated power of the V2?", "expected_docs": ["manual/specifications"], "answer": "Rated power is 1450 W", "tags": ["manual"]}
+{"id": "q095", "question": "Who pays to fix a tripped thermal cutout?", "expected_docs": ["support/no-power"], "answer": "is covered by the warranty", "tags": ["support", "rephrased"]}
+{"id": "q096", "question": "How do I fit a new group gasket?", "expected_docs": ["manual/gaskets"], "answer": "Switch off the machine and let the group cool for at least an hour. Lever out the old gasket with a flat screwdriver, working round the edge. Press the new gasket in with the bevelled side facing up toward the screen. Lock an empty portafilter in hard to seat it, then run a flush.", "tags": ["manual"]}
+{"id": "q097", "question": "What leaks and rattles should I worry about?", "expected_docs": ["support/leaks", "support/noisy-pump"], "tags": ["multi-doc"]}
+{"id": "q098", "question": "How do I fix sour shots?", "expected_docs": ["support/sour-shots"], "answer": "Grind finer, raise the brew temperature by one degree", "tags": ["support"]}
+{"id": "q099", "question": "How much power does the V2 draw in standby?", "expected_docs": ["faq/energy"], "answer": "4 W in standby", "tags": ["faq"]}
+{"id": "q100", "question": "How long do I soak a new Rivelle cartridge?", "expected_docs": ["manual/water-filter"], "answer": "for five minutes until no bubbles", "tags": ["manual"]}
+{"id": "q101", "question": "When is descaling due if no filter is fitted?", "expected_docs": ["manual/descaling"], "answer": "every 80 litres when no filter is fitted", "tags": ["manual", "rephrased"]}
+{"id": "q102", "question": "Can I turn off the service boiler when only brewing?", "expected_docs": ["manual/temperature"], "answer": "can be switched off when only brewing", "tags": ["manual", "rephrased"]}
+{"id": "q103", "question": "Can I use a step-up converter?", "expected_docs": ["faq/voltage"], "answer": "Step-up converters are not supported", "tags": ["faq"]}
+{"id": "q104", "question": "Which plant milk foams closest to whole milk?", "answer": "Oat milk labelled barista edition", "tags": ["span-only"]}
+{"id": "q105", "question": "How much power is the V2 rated at?", "expected_docs": ["manual/specifications"], "answer": "Rated power is 1450 W", "tags": ["manual", "rephrased"]}
+{"id": "q106", "question": "How do I make shots less bitter?", "expected_docs": ["support/bitter-shots"], "answer": "grind coarser or drop the temperature", "tags": ["support", "rephrased"]}
+{"id": "q107", "question": "How do I settle the bed before tamping?", "expected_docs": ["manual/tamping"], "answer": "Use a distribution tool or tap the basket twice", "tags": ["manual", "rephrased"]}
+{"id": "q108", "question": "Reset shot volumes to factory settings?", "expected_docs": ["manual/programming"], "answer": "Holding both cup buttons for ten seconds", "tags": ["manual", "rephrased"]}
+{"id": "q109", "question": "Will my scale fit on the drip grille?", "expected_docs": ["faq/accessories"], "answer": "under 4 cm tall", "tags": ["faq", "rephrased"]}
+{"id": "q110", "question": "How long does standard delivery take?", "expected_docs": ["faq/shipping"], "answer": "three to five working days", "tags": ["faq"]}
+{"id": "q111", "question": "What is the idle and standby draw?", "expected_docs": ["faq/energy"], "answer": "4 W in standby", "tags": ["faq", "rephrased"]}
+{"id": "q112", "question": "Can I plumb the V2 into a water line?", "expected_docs": ["faq/plumbing"], "answer": "part VS-220", "tags": ["faq", "rephrased"]}
+{"id": "q113", "question": "My espresso tastes sour and thin, why?", "expected_docs": ["manual/dial-in"], "answer": "Sour and thin means under-extracted", "tags": ["manual", "rephrased"]}
+{"id": "q114", "question": "Can I return a used machine?", "expected_docs": ["faq/returns"], "answer": "returned for store credit after a cleaning fee", "tags": ["faq"]}
+{"id": "q115", "question": "How long does a firmware update take?", "expected_docs": ["support/firmware-update"], "answer": "about 30 minutes", "tags": ["support"]}
+{"id": "q116", "question": "Why does the timer keep going after the pump stops?", "expected_docs": ["manual/pulling-shots"], "answer": "freezes two seconds after it stops", "tags": ["manual", "rephrased"]}
+{"id": "q117", "question": "How do the brew boiler and service boiler temperatures compare?", "expected_docs": ["manual/temperature", "manual/hot-water"], "tags": ["multi-doc"]}
+{"id": "q118", "question": "When do I swap the rubber ring?", "expected_docs": ["manual/gaskets"], "answer": "Replace the group gasket every 9 months", "tags": ["manual"]}
+{"id": "q119", "question": "Do new cartridges need soaking in water first?", "expected_docs": ["manual/water-filter"], "answer": "for five minutes until no bubbles", "tags": ["manual", "rephrased"]}
+{"id": "q120", "question": "How many drinks a day is the V2 rated for?", "expected_docs": ["faq/capacity"], "answer": "rated for 30 drinks a day", "tags": ["faq"]}
+{"id": "q121", "question": "Shots taste sour, what should I change?", "expected_docs": ["support/sour-shots"], "answer": "Grind finer, raise the brew temperature by one degree", "tags": ["support", "rephrased"]}
+{"id": "q122", "question": "Default brew temperature out of the box?", "expected_docs": ["manual/temperature"], "answer": "93 degrees", "tags": ["manual", "rephrased"]}
+{"id": "q123", "question": "Why is there a blue drop icon?", "expected_docs": ["manual/water-tank"], "answer": "the reservoir drops below 300 ml", "tags": ["manual", "rephrased"]}
+{"id": "q124", "question": "Is a tripped thermal cutout covered by the warranty?", "expected_docs": ["support/no-power"], "answer": "is covered by the warranty", "tags": ["support"]}
+{"id": "q125", "question": "How long should the shower screen soak in cleaner?", "expected_docs": ["support/slow-flow"], "answer": "soak the shower screen in cleaner for 30 minutes", "tags": ["support"]}
+{"id": "q126", "question": "Should sleepy-time roasts be milled differently?", "expected_docs": ["faq/decaf"], "answer": "need one step finer than regular beans", "tags": ["faq"]}
+{"id": "q127", "question": "What maintenance does the Rivelle filter and the group gasket need?", "expected_docs": ["manual/water-filter", "manual/gaskets"], "tags": ["multi-doc"]}
+{"id": "q128", "question": "Do I need the foam inserts if I send it in for repair?", "expected_docs": ["manual/unboxing"], "answer": "shipping the V2 for a warranty repair without them voids transport cover", "tags": ["manual", "rephrased"]}
+{"id": "q129", "question": "How much space above the V2 for the vents?", "expected_docs": ["manual/first-setup"], "answer": "40 mm of clearance", "tags": ["manual", "rephrased"]}
+{"id": "q130", "question": "Which roasts benefit from longer preinfusion?", "expected_docs": ["manual/preinfusion"], "answer": "Longer preinfusion helps light roasts", "tags": ["manual"]}
+{"id": "q131", "question": "Where should the tip sit for the first five seconds?", "expected_docs": ["manual/milk"], "answer": "just below the surface for the first five seconds", "tags": ["manual"]}
+{"id": "q132", "question": "Water under the left foot means what?", "expected_docs": ["support/leaks"], "answer": "the service boiler relief valve", "tags": ["support"]}
+{"id": "q133", "question": "Which roast is easiest to learn on?", "expected_docs": ["faq/beans"], "answer": "Medium roasts", "tags": ["faq"]}
+{"id": "q134", "question": "Is there a four-hole tip for bigger jugs?", "expected_docs": ["manual/steam-wand"], "answer": "part VS-418", "tags": ["manual", "rephrased"]}
+{"id": "q135", "question": "Is scale damage covered?", "expected_docs": ["faq/warranty"], "answer": "Scale damage is excluded", "tags": ["faq"]}
+{"id": "q136", "question": "What steam boiler pressure do I need for latte art?", "expected_docs": ["manual/milk"], "answer": "needs the gauge at 1.5 bar", "tags": ["manual"]}
+{"id": "q137", "question": "Where do I change the display language later?", "expected_docs": ["manual/first-setup"], "answer": "under Settings, then Region", "tags": ["manual"]}
+{"id": "q138", "question": "How long can preinfusion be?", "expected_docs": ["manual/preinfusion"], "answer": "from 0 to 10 seconds", "tags": ["manual", "rephrased"]}
+{"id": "q139", "question": "Can I make tea from the little spout, and how big a serving?", "expected_docs": ["manual/hot-water"], "answer": "dispenses up to 180 ml per press", "tags": ["manual"]}
+{"id": "q140", "question": "How deep should the tip sit at first?", "expected_docs": ["manual/milk"], "answer": "just below the surface for the first five seconds", "tags": ["manual", "rephrased"]}
+{"id": "q141", "question": "Starting recipe for espresso?", "expected_docs": ["manual/pulling-shots"], "answer": "19 g of coffee in and 38 g of espresso out", "tags": ["manual", "rephrased"]}
+{"id": "q142", "question": "What app version is needed for pairing?", "expected_docs": ["support/app-pairing"], "answer": "the app version 3.2 or later", "tags": ["support"]}
+{"id": "q143", "question": "How many years of warranty?", "expected_docs": ["faq/warranty"], "answer": "3 years from delivery", "tags": ["faq", "rephrased"]}
+{"id": "q144", "question": "How do I unblock the tip holes?", "expected_docs": ["support/steam-weak"], "answer": "stored under the drip grille", "tags": ["support", "rephrased"]}
+{"id": "q145", "question": "What pump pressure does the brew gauge show at full extraction?", "expected_docs": ["manual/pulling-shots"], "answer": "shows about 9 on the dial", "tags": ["manual"]}
+{"id": "q146", "question": "How do I test whether the pump is the problem?", "expected_docs": ["support/low-pressure"], "answer": "Use the blind basket to test", "tags": ["support"]}
+{"id": "q147", "question": "How many days for a repair under warranty?", "expected_docs": ["support/warranty-claim"], "answer": "14 days on average, door to door", "tags": ["support", "rephrased"]}
+{"id": "q148", "question": "How hot is the outlet water?", "expected_docs": ["manual/hot-water"], "answer": "about 85 degrees", "tags": ["manual", "rephrased"]}
+{"id": "q149", "question": "Best beans for a beginner?", "expected_docs": ["faq/beans"], "answer": "Medium roasts", "tags": ["faq", "rephrased"]}
+{"id": "q150", "question": "What are the steps to backflush with a cleaning tablet?", "expected_docs": ["manual/backflush"], "answer": "Fit the blind basket and drop one cleaning tablet into it. Lock the portafilter into the group and start a manual shot. Stop the pump after ten seconds and wait while the valve vents the foam. Repeat the cycle five times, then rinse with five cycles of clean water.", "tags": ["manual"]}

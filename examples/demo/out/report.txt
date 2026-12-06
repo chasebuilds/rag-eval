@@ -1,0 +1,54 @@
+rag-eval 0.1.0: 62 docs, 150 questions, 3 chunkers x 3 retrievers
+
+Best at k=5 by answered: fixed-80/20 + bm25  82.7% (95% CI 76.6% to 88.7%)
+Statistically tied with the best: 2 of 8 other configs (paired bootstrap, 1000 resamples)
+
+#  config                 answered  recall    MRR   nDCG  span coverage  vs best (answered)
+-  ---------------------  --------  ------  -----  -----  -------------  ---------------------
+1  fixed-80/20 + bm25        82.7%   89.3%  84.7%  85.8%          81.4%  best
+2  fixed-80/20 + hybrid      81.3%   88.0%  82.3%  83.6%          80.0%  -1.3 [-3.3, +0.0] tie
+3  fixed-80/20 + tfidf       81.3%   87.7%  82.8%  83.8%          80.0%  -1.3 [-3.3, +0.0] tie
+4  paragraph + bm25          73.3%   87.7%  85.2%  85.4%          71.4%  -9.3 [-14.7, -4.7]
+5  paragraph + hybrid        73.3%   87.7%  84.2%  84.6%          71.4%  -9.3 [-14.7, -4.7]
+6  sentence-3/2 + bm25       73.3%   87.0%  84.4%  84.6%          71.4%  -9.3 [-14.0, -4.7]
+7  sentence-3/2 + hybrid     73.3%   87.0%  83.7%  84.1%          71.4%  -9.3 [-14.0, -4.7]
+8  sentence-3/2 + tfidf      73.3%   86.7%  83.2%  83.6%          71.4%  -9.3 [-14.0, -4.7]
+9  paragraph + tfidf         72.7%   87.0%  83.9%  84.3%          70.7%  -10.0 [-15.3, -5.3]
+
+Metrics at k=5; deltas in points with 95% intervals.
+
+Chunkers:
+  fixed-80/20           95 chunks, 62 words on average, 10 answer spans cut by a boundary
+  paragraph            240 chunks, 22 words on average, 10 answer spans cut by a boundary
+  sentence-3/2         251 chunks, 29 words on average, 10 answer spans cut by a boundary
+
+Questions every config misses at k=5: 26 of 150
+  Answer split across a chunk boundary (10)
+    q010  What is the full routine for texturing milk?
+    q022  What is the first setup procedure before the first shot?
+    q041  How do I pair the app with the machine?
+    q046  How do I run the descaling program?
+    q070  How do I clean the shower screen properly?
+    q078  How do I install the Rivelle cartridge?
+    q086  How do I program a custom shot volume?
+    q091  What are the steps for a firmware update from the app?
+    q096  How do I fit a new group gasket?
+    q150  What are the steps to backflush with a cleaning tablet?
+  Vocabulary mismatch (10)
+    q030  How much H2O fits in the jug at the back?
+    q033  When does it go to sleep by itself?
+    q045  How can I save my own pour amount?
+    q060  How hard do I push down on the grounds?
+    q064  Will mine work if I move abroad?
+    q065  Do I need to blast the frother pipe briefly beforehand?
+    q068  How heavy is this thing to lift?
+    q118  When do I swap the rubber ring?
+    q126  Should sleepy-time roasts be milled differently?
+    q139  Can I make tea from the little spout, and how big a serving?
+  A distractor document outranks the right one (6)
+    q016  How much liquid does the drip tray hold before the float pops up?  [outranked by legacy-v1/drip-tray]
+    q032  Which grind setting on the burr grinder suits a ristretto shot?  [outranked by service-notes/grinder]
+    q052  How warm does the cup warmer tray get on top?  [outranked by community/cup-warmer]
+    q062  What water hardness level should the filter cartridge be set to?  [outranked by legacy-v1/water-hardness]
+    q136  What steam boiler pressure do I need for latte art?  [outranked by legacy-v1/steam-pressure]
+    q145  What pump pressure does the brew gauge show at full extraction?  [outranked by legacy-v1/pump-pressure]

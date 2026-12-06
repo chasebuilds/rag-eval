@@ -1,0 +1,37 @@
+# rag-eval config for the synthetic Verdella V2 docs. Every
+# key is optional; README.md lists the defaults.
+
+[eval]
+k = [1, 3, 5, 10]
+primary_k = 5
+rank_by = "answered"
+bootstrap = 1000
+seed = 7
+vocab_overlap_max = 0.34
+
+[[chunker]]
+kind = "fixed"
+size = 80
+overlap = 20
+
+[[chunker]]
+kind = "paragraph"
+max_words = 160
+
+[[chunker]]
+kind = "sentence"
+window = 3
+stride = 2
+
+[[retriever]]
+kind = "bm25"
+k1 = 1.2
+b = 0.75
+
+[[retriever]]
+kind = "tfidf"
+
+[[retriever]]
+kind = "hybrid"
+of = ["bm25", "tfidf"]
+rrf_k = 60
