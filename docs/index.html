@@ -845,6 +845,12 @@ document.addEventListener('click', (e) => {
 });
 document.addEventListener('keydown', (e) => {
   const open = sheet.classList.contains('on');
+  if (e.key === 'Escape' && !open && document.activeElement === $('#q')) {
+    /* Escape in the search box clears the filter and gives the keys back to the page */
+    const q = $('#q');
+    if (q.value) { q.value = ''; q.dispatchEvent(new Event('input')); }
+    q.blur();
+  }
   if (e.key === 'Escape') closeSheet();
   if (e.key === 'Tab' && open) {
     /* aria-modal: keep focus inside the sheet while it is open */

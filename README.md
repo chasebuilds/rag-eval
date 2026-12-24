@@ -237,7 +237,7 @@ ruff check .
 python -m pytest -q
 ```
 
-The suite has **1229** tests (a test checks the collected count is at least that). Most are
+The suite has **1230** tests (a test checks the collected count is at least that). Most are
 parametrized: 521 are per-file hygiene checks and 262 run the chunker invariants over sample
 texts and settings. The rest cover the metric math against hand-computed cases, BM25 and TF-IDF
 scores, the bootstrap, the CLI commands and exit codes, the HTML escaping, the JavaScript term

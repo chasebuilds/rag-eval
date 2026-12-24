@@ -129,3 +129,11 @@ def test_js_highlight_marks_terms_span_and_boundaries():
     assert out == ('Drop <mark class="a">one </mark><span class="cb cut">&gt;1</span>'
                    '<mark class="a"><mark class="q">cleaning</mark> <mark class="q">tablet'
                    '</mark> into</mark> it. &lt;b&gt; <mark class="q">Lock</mark> it.')
+
+
+def test_escape_in_search_clears_the_filter():
+    js = (ROOT / "src" / "rag_eval" / "assets" / "report.js").read_text(encoding="utf-8")
+    i = js.index("e.key === 'Escape' && !open && document.activeElement === $('#q')")
+    body = js[i:i + 300]
+    for needle in ("q.value = ''", "dispatchEvent(new Event('input'))", "q.blur()"):
+        assert needle in body
