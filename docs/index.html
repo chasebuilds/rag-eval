@@ -860,6 +860,12 @@ document.addEventListener('keydown', (e) => {
     else if (!e.shiftKey && (!inside || document.activeElement === f[f.length - 1])) { e.preventDefault(); f[0].focus(); }
   }
   if (e.key === '/' && !open && document.activeElement !== $('#q')) { e.preventDefault(); $('#q').focus(); }
+  /* 1-6 jump between the dock views, like the dock order; ignored while typing or with the sheet open */
+  const typing = /^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement?.tagName || '');
+  if (!open && !typing && !e.ctrlKey && !e.metaKey && !e.altKey && /^[1-9]$/.test(e.key)) {
+    const b = $$('.dock button')[Number(e.key) - 1];
+    if (b) { e.preventDefault(); location.hash = b.dataset.view; }
+  }
 });
 $('#q').addEventListener('input', (e) => {
   S.q = e.target.value;

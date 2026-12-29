@@ -137,3 +137,13 @@ def test_escape_in_search_clears_the_filter():
     body = js[i:i + 300]
     for needle in ("q.value = ''", "dispatchEvent(new Event('input'))", "q.blur()"):
         assert needle in body
+
+
+def test_number_keys_switch_dock_views():
+    js = (ROOT / "src" / "rag_eval" / "assets" / "report.js").read_text(encoding="utf-8")
+    i = js.index("/^[1-9]$/.test(e.key)")
+    body = js[i - 200:i + 200]
+    needles = ("!open", "!typing", "!e.ctrlKey", "$$('.dock button')[Number(e.key) - 1]",
+               "location.hash = b.dataset.view")
+    for needle in needles:
+        assert needle in body
